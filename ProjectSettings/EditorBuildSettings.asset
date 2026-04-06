@@ -9,9 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 0f93a36dc2cfebc4f93f4c5d2f951d47
   - enabled: 1
-    path: Assets/Scenes/Dialog Scene Test.unity
+    path: Assets/Scenes/Prolog.unity
     guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1
-    path: Assets/Scenes/Dialog Scene Test 2.unity
-    guid: 222055f7b12201d4f98a6ec3d1c63de3
+    path: Assets/Scenes/Chapter 1.unity
+    guid: 97636d07dd588f3499b01a9d59056e46
   m_configObjects: {}
